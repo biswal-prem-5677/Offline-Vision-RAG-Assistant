@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/biswal-prem-5677/Offline-Vision-RAG-Assistant/main/assets/banner.svg" alt="Offline Vision RAG" width="100%"/></p>
+
 <div align="center">
 
 # 🔎 Offline Vision RAG Assistant
